@@ -1,0 +1,629 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: url('./heroBackground.jpg') center/cover no-repeat;
+  filter: brightness(0.9);
+}
+
+/* Header Styling */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #ff0000, #ffffff, #0000ff); /* Red → White → Blue */
+  padding: 15px 40px;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Logo Section */
+.logo h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+  background-color: #650000ad; /* deep blue background */
+  padding: 0.1em 0.3em; /* space around text */ 
+  border-radius: 0.5em; /* rounded corners */ 
+  display: inline-block; /* keeps background tight to text */
+}
+
+.logo p {
+  font-size: 0.9rem;
+  color: #f0f0f0;
+}
+
+/* Navigation Links */
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #000; /* Contrast hover effect */
+}
+
+/* Call-to-Action Button */
+.nav-links .cta {
+  background-color: #fff;
+  color: #ff0000;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-links .cta:hover {
+  background-color: #0000ff;
+  color: #fff;
+}
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Hero Section */
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #000;
+  padding: 0 20px;
+
+}
+
+/* Hero Content */
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #0a0a0a;
+  margin-bottom: 30px;
+}
+
+/* Hero Button */
+.hero-btn {
+  display: inline-block;
+  background-color: #ff0000;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #0000ff;
+  color: #fff;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General Styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Navigation */
+.site-header {
+  background: linear-gradient(to right, #ff0000, #ffffff, #0000ff);
+  padding: 15px;
+}
+
+.site-header ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.site-header a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #000;
+  padding: 5px 10px;
+  transition: background 0.3s ease;
+}
+
+.site-header a.active,
+.site-header a:hover {
+  background-color: #0000ff;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  background-color: #ff0000;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #0000ff;
+}
+
+/* Section Containers */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+/* About Us Section */
+.about-us h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-us p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+/* How It Works Section */
+.how-it-works {
+  background-color: #ff0000;
+  color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+.how-it-works h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Why Section */
+.why {
+  background-color: #0000ff;
+  color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+.why h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.why ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.why ul li {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #f0f0f0;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General Styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Navigation */
+.site-header {
+  background: linear-gradient(to right, #ff0000, #ffffff, #0000ff);
+  padding: 15px;
+}
+
+.site-header ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.site-header a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #000;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.site-header a:hover {
+  background-color: #ff0000;
+  color: #fff;
+}
+
+.site-header a.active {
+  background-color: #0000ff;
+  color: #fff;
+}
+
+/* Section Containers */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* About Us Section */
+.about-us.red {
+  background-color: #f73f32;
+  color: #020202;
+}
+
+.about-us h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* About Us Section */
+.how-it-works.red {
+  background-color: #ff0000;
+  color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  padding: 20px;
+}
+
+.how-it-works h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+/* Why Section */
+.why.blue {
+  background-color: #0000ff;
+  color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  padding: 20px;
+}
+
+.why h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.why ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.why ul li {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #f0f0f0;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+
+.patient-data {
+  padding: 40px;
+  text-align: center;
+}
+
+.patient-data table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 60%;
+  background: #fff;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.patient-data th, .patient-data td {
+  border: 1px solid #ccc;
+  padding: 12px 20px;
+  text-align: left;
+}
+
+.patient-data th {
+  background-color: #0000ff;
+  color: #fff;
+  width: 30%;
+}
+
+.patient-data td {
+  background-color: #f9f9f9;
+}
+/* General Section Styling */
+.features {
+  background: linear-gradient(to right, #004080, #ffffff, #b30000); /* Blue → White → Red */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Title Styling */
+.features-title {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #004080; /* Deep Blue */
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Grid Layout */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Feature Card Styling */
+.feature-card {
+  background-color: #ffffff;
+  color: #333;
+  border: 3px solid #b30000; /* Red border */
+  border-radius: 12px;
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Headings inside cards */
+.feature-card h3 {
+  color: #004080; /* Blue headings */
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Paragraphs inside cards */
+.feature-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Hover Effects */
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 64, 128, 0.3);
+  border-color: #004080; /* Blue border on hover */
+}
+
+/* Responsive Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* How It Works Section */
+.how-it-works {
+  background-color: #ffffff; /* White background */
+  padding: 60px 20px;
+}
+
+.how-it-works .section-title {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #003366; /* Deep Blue */
+  margin-bottom: 40px;
+  border-bottom: 4px solid #cc0000; /* Red underline */
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+/* Grid Layout */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* Step Card Styling */
+.step-card {
+  background-color: #f0f8ff; /* Light Blue tint */
+  border: 2px solid #cc0000; /* Red border */
+  border-radius: 12px;
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card h3 {
+  font-size: 1.3rem;
+  color: #003366; /* Blue headings */
+  margin-bottom: 15px;
+}
+
+.step-card p {
+  font-size: 1rem;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* Hover Effect */
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 51, 102, 0.2);
+  background-color: #ffffff; /* White on hover */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .how-it-works .section-title {
+    font-size: 2rem;
+  }
+  .step-card {
+    padding: 20px;
+  }
+}
+/* Table styling */
+.form-table, .result-table {
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.form-table td, .result-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.form-table label {
+  font-weight: bold;
+}
+
+/* Buttons */
+.button {
+  background-color: #cc0000; /* Red */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #003366; /* Blue */
+}
+
+/* Result box */
+.result-box {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.result-box h3 {
+  color: #003366;
+}
+/* Card styling */
+.card {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #003366; /* Blue border */
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #cc0000; /* Red heading */
+}
+
+/* Table inside card */
+.card-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.card-table td {
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.card-table td:first-child {
+  font-weight: bold;
+  background-color: #f2f2f2;
+}
+
+/* Print button */
+.button {
+  background-color: #cc0000; /* Red */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.button:hover {
+  background-color: #003366; /* Blue hover */
+}
+
+/* Table */ 
+.data-table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  margin-top: 1rem; 
+} 
+.data-table th, .data-table td { 
+  border: 1px solid #ccc; 
+  padding: 0.7rem; 
+  text-align: center; 
+} 
+.data-table th { 
+  background: #003366; 
+  color: #fff; 
+} 
+.data-table tr:nth-child(even) { 
+  background: #f2f2f2; 
+}
+
+
+
+
+
+
+
+

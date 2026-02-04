@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient's Data - No Typ0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="patientdata.html" class="active">Patient's Data</a></li>
+        <li><a href="records.html">Records</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Patient's Data</h1>
+      <p>Below are the details collected from the No Typ0 prototype.</p>
+    </div>
+  </section>
+
+  <!-- JavaScript to fetch data -->
+  <script>
+    // Example: Replace with actual ESP/Arduino endpoint
+    fetch("http://192.168.4.1/data") // ESP serving JSON data
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById("patient-name").textContent = data.name;
+        document.getElementById("patient-age").textContent = data.age;
+        document.getElementById("patient-gender").textContent = data.gender;
+        document.getElementById("patient-blood").textContent = data.bloodType;
+      })
+      .catch(error => {
+        console.error("Error fetching patient data:", error);
+      });
+  </script>
+</body>
+</html>
+
+<!-- Patient's Data-->
+<section id="form">
+  <h2>Patient Data Entry</h2>
+  <form id="patientForm">
+    <table class="form-table">
+      <tr>
+        <td><label for="name">Full Name</label></td>
+        <td><input type="text" id="name" required></td>
+      </tr>
+      <tr>
+        <td><label for="sex">Sex</label></td>
+        <td>
+          <select id="sex" required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="age">Age</label></td>
+        <td><input type="number" id="age" min="0" required></td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align:center;">
+          <button type="submit" class="button">Submit</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+
+  <div id="result" class="result-box">
+    <h3>Prototype Reading Result</h3>
+    <table class="result-table">
+      <tr>
+        <td>Blood Type:</td>
+        <td id="bloodType">--</td>
+      </tr>
+      <tr>
+        <td>Can Donate To:</td>
+        <td id="donation">--</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+ <!-- Blood Type Card -->
+<section id="card">
+  <h2>Blood Type Card</h2>
+  <div class="card" id="bloodCard">
+    <h3>Blood Type Card | Innovision</h3>
+    <table class="card-table">
+      <tr>
+        <td><strong>Name:</strong></td>
+        <td><span id="cardName">--</span></td>
+      </tr>
+      <tr>
+        <td><strong>Sex:</strong></td>
+        <td><span id="cardSex">--</span></td>
+      </tr>
+      <tr>
+        <td><strong>Age:</strong></td>
+        <td><span id="cardAge">--</span></td>
+      </tr>
+      <tr>
+        <td><strong>Blood Type:</strong></td>
+        <td><span id="cardBlood">--</span></td>
+      </tr>
+      <tr>
+        <td><strong>Rhesus:</strong></td>
+        <td><span id="cardRhesus">--</span></td>
+      </tr>
+    </table>
+  </div>
+<button onclick="printCard()" class="button">Print Card</button> 
+</section> 
+<script> 
+function printCard() { 
+// Get the card content 
+var cardContent = document.getElementById("bloodCard").innerHTML; 
+// Open a new window for printing 
+var printWindow = window.open('', '', 'height=600,width=400'); 
+printWindow.document.write('<html><head><title>Blood Type Card</title>'); 
+printWindow.document.write('<style>'); 
+printWindow.document.write('body { font-family: Arial, sans-serif; padding: 20px; }'); 
+printWindow.document.write('.card-table { width: 100%; border-collapse: collapse; }'); 
+printWindow.document.write('.card-table td { border: 1px solid #ccc; padding: 8px; }'); 
+printWindow.document.write('.card-table td:first-child { font-weight: bold; background-color: #f2f2f2; }'); 
+printWindow.document.write('</style></head><body>'); 
+printWindow.document.write(cardContent); printWindow.document.write('</body></html>'); 
+printWindow.document.close(); printWindow.print(); } 
+</script>
+<!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Innovision - No Typ0 | Holy Trinity Academy STEM A</p>
+  </footer>
